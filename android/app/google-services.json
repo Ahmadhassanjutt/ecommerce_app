@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457545172553",
+    "project_id": "shopapp-95ea4",
+    "storage_bucket": "shopapp-95ea4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457545172553:android:4bd1686fcc47b7b94b6198",
+        "android_client_info": {
+          "package_name": "com.pms.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkmIrDi6jK_JzJhNMaBdQs1-cpf6YLVoo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
